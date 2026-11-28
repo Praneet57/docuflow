@@ -14,9 +14,12 @@ services:
     environment:
       DATABASE_URL: postgresql+asyncpg://docuflow:docuflow_pass@postgres:5432/docuflow_db
       REDIS_URL: redis://redis:6379/0
-      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2}
       SECRET_KEY: ${SECRET_KEY:-changeme_in_production}
       DEBUG: ${DEBUG:-false}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     depends_on:
       postgres:
         condition: service_healthy
@@ -44,16 +47,17 @@ services:
     environment:
       DATABASE_URL: postgresql+asyncpg://docuflow:docuflow_pass@postgres:5432/docuflow_db
       REDIS_URL: redis://redis:6379/0
-      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2}
       SECRET_KEY: ${SECRET_KEY:-changeme_in_production}
       DEBUG: ${DEBUG:-false}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     depends_on:
       postgres:
         condition: service_healthy
       redis:
         condition: service_healthy
-      ollama:
-        condition: service_started
     volumes:
       - uploaded_files:/app/uploads  # shares the same upload volume as the API
     networks:
@@ -118,8 +122,9 @@ services:
     networks:
       - docuflow_net
 
-  # ─── Ollama (local AI) ─────────────────────────────────────────────────────
+  # ─── Ollama (optional containerized AI — disabled by default when using local Ollama) ──
   ollama:
+    profiles: ["docker-ollama"]
     image: ollama/ollama:latest
     container_name: docuflow_ollama
     restart: unless-stopped
