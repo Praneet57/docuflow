@@ -30,6 +30,7 @@ from celery import Task
 from celery.utils.log import get_task_logger
 
 from app.worker import celery_app
+from app.database import dispose_engine
 from app.services.pipeline import PermanentPipelineError, PipelineError, run as pipeline_run
 from app.config import settings
 
@@ -75,11 +76,17 @@ def process_document(self: Task, document_id: str) -> dict:
     )
 
     # ── Create a fresh event loop for this task ────────────────────────────────
+    async def _run_and_cleanup() -> None:
+        try:
+            await pipeline_run(doc_uuid)
+        finally:
+            await dispose_engine()
+
     loop = asyncio.new_event_loop()
     asyncio.set_event_loop(loop)
 
     try:
-        loop.run_until_complete(pipeline_run(doc_uuid))
+        loop.run_until_complete(_run_and_cleanup())
         logger.info("✅ Task completed successfully for document %s", document_id)
         return {"document_id": document_id, "status": "completed"}
 
