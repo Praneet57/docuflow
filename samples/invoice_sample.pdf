@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 781 >>
+stream
+BT /F1 12 Tf 72 750 Td (INVOICE) Tj 0 -18 Td (Invoice Number: INV-2024-0042) Tj 0 -18 Td (Invoice Date: January 15, 2024) Tj 0 -18 Td (Due Date: February 15, 2024) Tj 0 -18 Td (From: Acme Technology Solutions) Tj 0 -18 Td (123 Business Park Drive Suite 400) Tj 0 -18 Td (San Francisco CA 94105) Tj 0 -18 Td (Bill To: Global Enterprises Inc.) Tj 0 -18 Td (456 Corporate Boulevard) Tj 0 -18 Td (New York NY 10001) Tj 0 -18 Td (Cloud Hosting Pro Plan  1  499.00   499.00) Tj 0 -18 Td (API Integration Service 5  150.00   750.00) Tj 0 -18 Td (Premium Support Annual  1  299.00   299.00) Tj 0 -18 Td (Data Migration Package  1  1200.00  1200.00) Tj 0 -18 Td (Subtotal: 2748.00) Tj 0 -18 Td (Tax 8.5 pct: 233.58) Tj 0 -18 Td (Total Due: 2981.58) Tj 0 -18 Td (Payment Terms: Net 30) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001073 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1143
+%%EOF

@@ -1,0 +1,3 @@
+"""
+DocuFlow AI — Application package.
+"""

@@ -1,0 +1,47 @@
+# ── Web Framework ─────────────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+
+# ── Data Validation & Settings ────────────────────────────────────────────────
+pydantic[email]
+pydantic-settings
+
+# ── Database (PostgreSQL + async ORM + migrations) ────────────────────────────
+sqlalchemy[asyncio]
+asyncpg
+alembic
+psycopg2-binary     # sync driver needed by Alembic for migrations
+
+# ── Authentication ────────────────────────────────────────────────────────────
+pyJWT
+pwdlib[argon2]
+
+# ── Redis & Background Task Queue ─────────────────────────────────────────────
+redis
+celery
+flower          # Celery monitoring dashboard (port 5555)
+
+# ── HTTP Client (Ollama API calls) ────────────────────────────────────────────
+httpx
+
+# ── File Handling (document uploads) ─────────────────────────────────────────
+python-multipart
+aiofiles
+
+# ── Environment / Config ─────────────────────────────────────────────────────
+python-dotenv
+
+# ── Document Parsing & OCR ────────────────────────────────────────────────────
+pdfplumber          # digital PDF text + table extraction
+pypdf               # lightweight fallback PDF reader
+python-docx         # Word document parsing
+Pillow              # image processing (required by pytesseract)
+pytesseract         # OCR wrapper for Tesseract engine
+
+# ── Rate Limiting ─────────────────────────────────────────────────────────────
+slowapi              # API rate limiting (per-IP via slowapi/limits)
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+pytest               # test runner
+pytest-asyncio       # async test support
+aiosqlite            # in-memory SQLite for async tests

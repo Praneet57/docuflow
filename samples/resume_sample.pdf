@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 963 >>
+stream
+BT /F1 12 Tf 72 750 Td (SARAH CHEN) Tj 0 -18 Td (Senior Software Engineer) Tj 0 -18 Td (sarah.chen@email.com  555-234-5678  San Francisco CA) Tj 0 -18 Td (PROFESSIONAL SUMMARY) Tj 0 -18 Td (Full-stack engineer with 6 plus years building scalable APIs) Tj 0 -18 Td (SKILLS) Tj 0 -18 Td (Languages: Python Go TypeScript SQL) Tj 0 -18 Td (Frameworks: FastAPI Django React Next.js) Tj 0 -18 Td (Infrastructure: AWS Docker Kubernetes Terraform) Tj 0 -18 Td (Databases: PostgreSQL Redis MongoDB Elasticsearch) Tj 0 -18 Td (WORK EXPERIENCE) Tj 0 -18 Td (Senior Software Engineer  Stripe  2021 to Present) Tj 0 -18 Td (Designed payment processing microservices for 10M daily txns) Tj 0 -18 Td (Reduced API latency by 40 pct through caching optimization) Tj 0 -18 Td (Software Engineer  Twilio  2019 to 2021) Tj 0 -18 Td (Built real-time messaging APIs serving 500K connections) Tj 0 -18 Td (EDUCATION) Tj 0 -18 Td (B.S. Computer Science  UC Berkeley  2019  GPA 3.8) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001255 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1325
+%%EOF
