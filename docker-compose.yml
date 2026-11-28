@@ -15,7 +15,7 @@ services:
       DATABASE_URL: postgresql+asyncpg://docuflow:docuflow_pass@postgres:5432/docuflow_db
       REDIS_URL: redis://redis:6379/0
       OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
-      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:0.5b}
       SECRET_KEY: ${SECRET_KEY:-changeme_in_production}
       DEBUG: ${DEBUG:-false}
     extra_hosts:
@@ -48,7 +48,7 @@ services:
       DATABASE_URL: postgresql+asyncpg://docuflow:docuflow_pass@postgres:5432/docuflow_db
       REDIS_URL: redis://redis:6379/0
       OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
-      OLLAMA_MODEL: ${OLLAMA_MODEL:-llama3.2}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5:0.5b}
       SECRET_KEY: ${SECRET_KEY:-changeme_in_production}
       DEBUG: ${DEBUG:-false}
     extra_hosts:
